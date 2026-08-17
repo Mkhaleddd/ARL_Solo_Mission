@@ -36,6 +36,7 @@ int main() {
 
     std::cout << "Stopping distance: " << stoppingDistance << " m\n";
     std::cout << "Emergency brake: " << (emergencyBrake ? "ENGAGE" : "clear") << '\n';
+    std::cin.get(); // Pauses execution so the window stays open
 
     return 0;
 }

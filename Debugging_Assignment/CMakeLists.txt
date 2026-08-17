@@ -5,8 +5,10 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+# Add all required C++ source files here
 add_executable(rover_safety_monitor
-	main.cpp
+    main.cpp
+    src/safety_monitor.cpp
 )
 
 target_include_directories(rover_safety_monitor PRIVATE include)

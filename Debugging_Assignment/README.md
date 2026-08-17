@@ -81,4 +81,3 @@ A short successful build/run log or screenshot is optional but appreciated.
 
 ## AI Usage
 AI is not forbidden, but you will be evaluated very carefully & thoroughly. You must understand and be able to explain every submitted change AND all the caveats around it during your interview.
-w

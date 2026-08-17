@@ -22,7 +22,7 @@ std::vector<Obstacle> processDetections(
     const double cosine = cos(headingRadians);
     const double sine = sin(headingRadians);
 
-    for (std::size_t index = 0; index < detections.size();index++) {
+    for (std::size_t index = 0; index < detections.size();++index) {
         const auto& detection = detections[index];
         const double range = hypot(detection.forward, detection.left);
         const bool validConfidence = detection.confidence <= 1.0
